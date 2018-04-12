@@ -12,10 +12,7 @@ The example configuration resolves a attribute containing not-before timestamp i
         </entry>
 
         <entry key="authn/IPAddress">
-            <bean parent="shibboleth.authn.MFA.Transition" p:nextFlow="authn/storage" />
-            <!-- Use following instead if you want to control forceAuthn and or revocation. 
             <bean parent="shibboleth.authn.MFA.Transition" p:nextFlowStrategy-ref="doStorageWithRevocation" /> 
-            -->
         </entry>
 
         <entry key="authn/storage">
