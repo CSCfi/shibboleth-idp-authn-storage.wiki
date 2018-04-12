@@ -10,7 +10,7 @@ Copy configurations files and flows.
 
 Add idp-storageauthn.properties to idp.properties as a additional property file.
 
-    idp.additionalProperties= /conf/ldap.properties, /conf/saml-nameid.properties, /conf/services.properties,/conf/authn/duo.properties**, /conf/idp-storageauthn.properties**
+    idp.additionalProperties= /conf/ldap.properties, /conf/saml-nameid.properties, /conf/services.properties,/conf/authn/duo.properties, /conf/idp-storageauthn.properties
 
 Copy binaries and repackage idp.
 
