@@ -1,6 +1,6 @@
 **Current File(s)**: conf/authn/storage-authn-config.xml, conf/authn/mfa-authn-config.xml, conf/authn/general-authn.xml
 
-##Introduction
+## Introduction
 This page contains configuration examples for a case MFA case of combining IPAddress and Password authentication and using Storage authentication to store the result of Password authentication for the coming times.
 
 ## Configuring authentication flows to use by storage authentication.
