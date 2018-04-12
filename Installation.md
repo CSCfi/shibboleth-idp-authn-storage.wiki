@@ -4,7 +4,7 @@ Fetch the project and compile it.
     cd shibboleth-idp-authn-storage
     mvn package
 
-Copy configurations files and flows.
+Copy configuration files and flows.
 
     cp -r idp-authn-impl-storage/src/main/resources/* /opt/shibboleth-idp
 
