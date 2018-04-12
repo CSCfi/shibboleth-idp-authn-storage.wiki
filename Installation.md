@@ -18,3 +18,5 @@ Copy binaries and repackage idp.
     cp idp-authn-api-storage/target/idp-authn-api-storage-0.5.0-SNAPSHOT.jar /opt/shibboleth-idp/edit-webapp/WEB-INF/lib/
     cd /opt/shibboleth-idp/bin/
     ./build.sh 
+
+Now by restarting the service the new features are available for configuration.
