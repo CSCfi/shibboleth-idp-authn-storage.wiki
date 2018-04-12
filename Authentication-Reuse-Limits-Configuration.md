@@ -11,7 +11,7 @@ The default reuse limits are defined in file _storage-authn-config.xml_. It cont
 
     `<bean id="AuthenticationEventLimits" parent="RPLimits" p:authenticationMaxAge="PT48H" p:lastAppliedMaxAge="PT8H" p:appliedTimesMax="10" />`
 
-Interpreted as "The stored event may not be used more than ten times, it may not be used if has not been applied with 8 hours from last time and it may not be used after total of 48 hours.
+Interpreted as "The stored event may not be used more than ten times, it may not be used if has not been applied within 8 hours and it may not be used after total of 48 hours.
 
 ## Relying party limits
 Reuse limits may also be defined per relying party. Those are listed in _RelyingPartyLimits_ - list. 
