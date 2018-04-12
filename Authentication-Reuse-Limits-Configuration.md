@@ -1,7 +1,7 @@
 **Current File(s)**: conf/authn/storage-authn-config.xml
 
 ## Introduction
-This page contains configuration principles on how to limit the use of existing Storage authentication results.
+This page contains configuration principles on how to limit the use of existing Storage authentication result.
 
 ## Default limits.
 The default reuse limits are defined in file _storage-authn-config.xml_. It contains a bean _AuthenticationEventLimits_ that has following properties to be set:
