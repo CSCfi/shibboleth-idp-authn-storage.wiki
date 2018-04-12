@@ -18,7 +18,7 @@ The storage authentication is configured to identify 1) flow producing authentic
         <ref bean="authn/Password" />
     </util:list>
 
-has a naive example of defining the _IPAddress_ as flow producing the username and _Password_ as the flow of which result we want to use as storage authentication result. You may define multiple flows for each purpose in which case the first flow in the list that is able to produce the result is used.
+has a naive example of defining the _IPAddress_ as the flow producing the username and _Password_ as the flow of which result we want to use as storage authentication result. You may define multiple flows for each purpose in which case the first flow in the list that is able to produce the result is used.
 
 ## Appyling storage authentication in Shibboleth Multi Factor Authentication.
 Multi Factor Authentication is configured to file _mfa-authn-config-example.xml_. The provided file _conf/authn/mfa-authn-config-example.xml_ contains following simplified snippet. 
