@@ -1,4 +1,4 @@
 Welcome to the shibboleth-idp-authn-storage wiki!
 
-[[Installation|Installation]]
-[[Configuration|Configuration]]
+* [[Installation|Installation]]
+* [[Configuration|Configuration]]
