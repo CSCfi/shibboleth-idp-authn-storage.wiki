@@ -1,4 +1,4 @@
-**Current File(s)**: conf/authn/storage-authn-config.xml, conf/authn/mfa-authn-config.xml
+**Current File(s)**: conf/authn/storage-authn-config.xml, conf/authn/mfa-authn-config.xml, conf/authn/general-authn.xml
 
 ## Configuring authentication flows to use by storage authentication.
 The storage authentication needs to be configured for authentication flows that produce the user key (username) to store and fetch results for and the actual flows that produce the result to be stored. The flows are defined in file _storage-authn-config.xml_.  The example snippet 
@@ -49,3 +49,29 @@ Multi Factor Authentication is configured to file _mfa-authn-config-example.xml_
     </util:map>
 
 The example mfa authentication performs first IPAddress authentication. If storage authentication is able to locate a satisfactory result for the user (username provided by IPAddress) that result is set as authentication result. If no result is found, Password authentication flow is executed. If Password authentication result is success, the result is saved to storage for next login.
+
+## Declaring storage authentication flows
+For MFA flow to use storage authentication flows they need to be declared as available flow in general-auth.xml. Note that the storage authentication flow should match for it's definition the flow it stores the result for. The following example is for the Password case we have followed.
+
+    <bean id="authn/storage" parent="shibboleth.AuthenticationFlow"
+                p:passiveAuthenticationSupported="true"
+                p:forcedAuthenticationSupported="true" >
+        <property name="supportedPrincipals">
+            <list>
+              <bean parent="shibboleth.SAML2AuthnContextClassRef"
+                  c:classRef="urn:oasis:names:tc:SAML:2.0:ac:classes:PasswordProtectedTransport" />
+              <bean parent="shibboleth.SAML2AuthnContextClassRef"
+                  c:classRef="urn:oasis:names:tc:SAML:2.0:ac:classes:Password" />
+              <bean parent="shibboleth.SAML1AuthenticationMethod"
+                  c:method="urn:oasis:names:tc:SAML:1.0:am:password" />
+            </list>
+          </property>
+        </bean> 
+
+**Note!** forcedAuthentication case is not documented yet. 
+
+We need to define also the flow that stores the result. It never produces the result so the supported principals is irrelevant.
+
+    <bean id="authn/store" parent="shibboleth.AuthenticationFlow"
+                p:passiveAuthenticationSupported="true"
+                p:forcedAuthenticationSupported="true" />
