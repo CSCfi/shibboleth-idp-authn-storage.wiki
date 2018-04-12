@@ -1,5 +1,8 @@
 **Current File(s)**: conf/authn/storage-authn-config.xml, conf/authn/mfa-authn-config.xml, conf/authn/general-authn.xml
 
+##Introduction
+This page contains configuration examples for a case MFA case of combining IPAddress and Password authentication and using Storage authentication to store the result of Password authentication for the coming times.
+
 ## Configuring authentication flows to use by storage authentication.
 The storage authentication needs to be configured for authentication flows that produce the user key (username) to store and fetch results for and the actual flows that produce the result to be stored. The flows are defined in file _storage-authn-config.xml_.  The example snippet 
 
@@ -51,7 +54,7 @@ Multi Factor Authentication is configured to file _mfa-authn-config-example.xml_
 The example mfa authentication performs first IPAddress authentication. If storage authentication is able to locate a satisfactory result for the user (username provided by IPAddress) that result is set as authentication result. If no result is found, Password authentication flow is executed. If Password authentication result is success, the result is saved to storage for next login.
 
 ## Declaring storage authentication flows
-For MFA flow to use storage authentication flows they need to be declared as available flow in general-auth.xml. Note that the storage authentication flow should match for it's definition the flow it presents the stored result for. The following example is for the Password case we have followed.
+For MFA flow to use storage authentication flows they need to be declared as available flows in general-auth.xml. Note that the storage authentication flow should match for it's definition the flow it presents the stored result for. The following example is for the Password case we have followed.
 
     <bean id="authn/storage" parent="shibboleth.AuthenticationFlow"
                 p:passiveAuthenticationSupported="true"
