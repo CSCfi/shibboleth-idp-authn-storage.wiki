@@ -4,7 +4,7 @@
 This page contains configuration examples for a case MFA case of combining IPAddress and Password authentication and using Storage authentication to store the result of Password authentication for the coming times.
 
 ## Configuring authentication flows to use by storage authentication.
-The storage authentication needs to be configured for authentication flows that produce the user key (username) to store and fetch results for and the actual flows that produce the result to be stored. The flows are defined in file _storage-authn-config.xml_.  The example snippet 
+The storage authentication is configured to identify 1) flow producing authentication result containing the subject we look stored result (or save it) and 2) flow that produces the actual result we want to save. The input flows are defined in file _storage-authn-config.xml_.  The example snippet 
 
     <!-- List authentication flow(s) used to identify user. The username of the first listed flow able to provide it will 
         be used as the key -->
