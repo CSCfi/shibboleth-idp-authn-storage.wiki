@@ -1,4 +1,4 @@
-## Files: **/opt/shibboleth-idp/conf/authn/storage-authn-config.xml, mfa-authn-config.xml**
+**Current File(s)**: opt/shibboleth-idp/conf/authn/storage-authn-config.xml, mfa-authn-config.xml
 
 ## Configuring authentication flows to use by storage authentication.
 The storage authentication needs to be configured for authentication flows that produce the user key (username) to store and fetch results for and the actual flows that produce the result to be stored. The flows are defined in file _storage-authn-config.xml_.  The example snippet 
