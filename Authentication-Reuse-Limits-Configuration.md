@@ -20,4 +20,4 @@ Reuse limits may also be defined per relying party. Those are listed in _Relying
         <bean id="example" parent="RPLimits" p:relyingPartyId="https://example.com" p:appliedTimesMax="5" /> 
     </util:list>
  
-The example configuration limits reuse of result to 5 times for relying party _https://example.com_
+The example configuration limits reuse of result to 5 times for relying party _https://example.com_ without other restrictions.
