@@ -3,7 +3,7 @@
 ## Revocation and forceAuthn
 To implement storage authentication revocation and for using Storage authentication a more complex MFA configurations is required. The example is a modified snippet from provided _mfa-authn-config-example.xml_ file.
 
-The example configuration resolves a attribute containing not-before timestamp in ms from epoch. Any authentication result issued before is considered not valid.
+The example configuration resolves a attribute containing not-before timestamp in ms from epoch. Any authentication result issued before is considered not valid. **NOTE! Missing still forceAuthn example.**
 
     <util:map id="shibboleth.authn.MFA.TransitionMap">
 
