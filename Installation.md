@@ -19,7 +19,7 @@ Add idp-storageauthn.properties to idp.properties as a additional property file.
 
 Copy binaries and repackage idp.
 
-The instructions assume you have already installed social login modules of [[MPASSid-proxy-0.9.3|https://github.com/Digipalvelutehdas/MPASSid-proxy/releases/tag/MPASSid-proxy-0.9.3]]. If that is not the case you need to include dependencies from shibboleth-idp-authn-storage/idp-authn-impl-storage/target/dependency - directory before repackaging idp.
+Note!. The instructions assume you have already installed social login modules of [[MPASSid-proxy-0.9.3|https://github.com/Digipalvelutehdas/MPASSid-proxy/releases/tag/MPASSid-proxy-0.9.3]]. If that is not the case you need to include dependencies from shibboleth-idp-authn-storage/idp-authn-impl-storage/target/dependency - directory before repackaging idp.
 
 
     cp idp-authn-impl-storage/target/idp-authn-impl-storage-0.5.0-SNAPSHOT.jar /opt/shibboleth-idp/edit-webapp/WEB-INF/lib/
