@@ -35,7 +35,7 @@ Multi Factor Authentication is configured to file _mfa-authn-config-example.xml_
         <!-- An implicit final rule will return whatever the final flow returns. -->
     </util:map>
 
-The example mfa authentication performs first IPAddress authentication. Next storage authentication tries to  locate a existing result for the user. Id result is located, mfa execution ends.  If no storage authentications result is found, Password authentication flow is executed. If Password authentication result is success, storage authentication result is stored for the user to be applied in next login. 
+The example mfa authentication performs first IPAddress authentication. Next storage authentication tries to  locate a existing result for the user. If result is located, mfa execution ends successfully.  If no storage authentications result is found, Password authentication flow is executed. If Password authentication result is success, storage authentication result is stored for the user to be applied in next login. 
 
 Note that the components rely on having canonical username available in the phase _authn/storage_ is executed. Also, the flow _authn/store_ relies on having username being resolved prior by _authn/storage_ flow. Therefore execution of the flow _authn/store_ must always precede executing _authn/store_.
 
