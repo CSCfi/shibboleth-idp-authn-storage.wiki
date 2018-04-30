@@ -1,7 +1,7 @@
 **Current File(s)**: conf/authn/storage-authn-config.xml, conf/authn/mfa-authn-config.xml, conf/authn/general-authn.xml
 
 ## Introduction
-This page contains configuration examples for a naive MFA case of combining IPAddress and Password authentication and using Storage authentication to store the result of Password authentication for the coming times.
+This page contains configuration examples for a naive MFA case of combining IPAddress and Password authentication and using Storage authentication to store a result on the basis of Password authentication has been performed.
 
 
 ## Appyling storage authentication in Shibboleth Multi Factor Authentication.
