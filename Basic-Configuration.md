@@ -4,7 +4,7 @@
 This page contains configuration examples for a naive MFA case of combining IPAddress and Password authentication and using Storage authentication to "cache" Password authentication.
 
 
-## Appyling storage authentication in Shibboleth Multi Factor Authentication.
+## Applying storage authentication in Shibboleth Multi Factor Authentication.
 Multi Factor Authentication is configured to file _mfa-authn-config-example.xml_. The provided file _conf/authn/mfa-authn-config-example.xml_ contains following simplified snippet. 
 
     <util:map id="shibboleth.authn.MFA.TransitionMap">
